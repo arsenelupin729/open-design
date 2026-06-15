@@ -1,0 +1,19 @@
+{
+  "candidateId": "1fb9f64c-8c7e-4282-be1f-a5daae39e05d",
+  "projectId": "be132a06-4f50-463f-a3c9-b753198a173d",
+  "runId": "b550e933-e86f-40ac-9770-a779c51e264c",
+  "conversationId": "1548e190-858a-4def-8085-5299df9f778b",
+  "provenance": {
+    "summary": "Detected from Deep-Connect-DESIGN.md after a successful run.",
+    "detectedAt": 1781507991179
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "Deep-Connect-DESIGN.md",
+      "label": "Deep-Connect-DESIGN.md",
+      "size": 14700,
+      "copied": true
+    }
+  ]
+}
